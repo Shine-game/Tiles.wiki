@@ -16,5 +16,7 @@ Symmetry indicators seem to glitch sometimes. Suspicion: they read each color se
 “Symmetric designs are stored as clean 900×900 PNG artwork” -> add a limit to the number of saved pieces with a delete button.
 “State is held in memory; restarting the app starts a fresh game.” -> change this.
 
+The offered tile should dissapear from the top position after its moved.
+
 
 

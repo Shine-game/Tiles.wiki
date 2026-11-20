@@ -18,5 +18,7 @@ Symmetry indicators seem to glitch sometimes. Suspicion: they read each color se
 
 The offered tile should dissapear from the top position after its moved.
 
+Endgame behaviour
 
+Volume controls
 

@@ -22,3 +22,5 @@ Endgame behaviour
 
 Volume controls
 
+Buttons with font "Lora regular"
+
